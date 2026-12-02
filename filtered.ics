@@ -7,50 +7,11 @@ X-ORIGINAL-URL:https://usosweb.panschelm.edu.pl/kontroler.php?_action=home
 X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-SUMMARY:W - Wytrzymałość materiałów [wykład]
-DTSTART;VALUE=DATE-TIME:20261201T094500
-DTEND;VALUE=DATE-TIME:20261201T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158835@usosapi.panschelm.edu.pl
-DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
- tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
- okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
-LOCATION:ul. Pocztowa 54A\, 22-100 Chełm\, Polska
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:C - Matematyka III [ćwiczenia]
-DTSTART;VALUE=DATE-TIME:20261201T113000
-DTEND;VALUE=DATE-TIME:20261201T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158211@usosapi.panschelm.edu.pl
-DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
- usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
- jecia&gr_nr=1&zaj_cyk_id=51024\n
-LOCATION:Depułtycze Królewskie 55\, 22-100\, Polska
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
-DTSTART;VALUE=DATE-TIME:20261201T131500
-DTEND;VALUE=DATE-TIME:20261201T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158547@usosapi.panschelm.edu.pl
-DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
- yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
- dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
-LOCATION:Depułtycze Królewskie 55\, 22-100\, Polska
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261202T094500
 DTEND;VALUE=DATE-TIME:20261202T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158412@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244127@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -62,8 +23,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261202T113000
 DTEND;VALUE=DATE-TIME:20261202T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158943@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244658@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -75,8 +36,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20261203T080000
 DTEND;VALUE=DATE-TIME:20261203T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158260@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243975@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -88,8 +49,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261203T150000
 DTEND;VALUE=DATE-TIME:20261203T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159296@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245011@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -101,8 +62,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261203T164500
 DTEND;VALUE=DATE-TIME:20261203T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158685@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244400@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -114,8 +75,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20261204T094500
 DTEND;VALUE=DATE-TIME:20261204T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158530@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244245@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -127,8 +88,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261204T113000
 DTEND;VALUE=DATE-TIME:20261204T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159136@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244851@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -140,8 +101,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20261208T094500
 DTEND;VALUE=DATE-TIME:20261208T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158836@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244551@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -153,8 +114,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261208T113000
 DTEND;VALUE=DATE-TIME:20261208T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158212@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243927@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -166,8 +127,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261208T131500
 DTEND;VALUE=DATE-TIME:20261208T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158548@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244263@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -179,8 +140,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261209T094500
 DTEND;VALUE=DATE-TIME:20261209T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158413@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244128@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -192,8 +153,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261209T113000
 DTEND;VALUE=DATE-TIME:20261209T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158944@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244659@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -205,8 +166,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20261210T080000
 DTEND;VALUE=DATE-TIME:20261210T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158261@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243976@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -218,8 +179,8 @@ BEGIN:VEVENT
 SUMMARY:C - Techniki i systemy pomiarowe [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261210T094500
 DTEND;VALUE=DATE-TIME:20261210T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158844@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244559@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B17\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51037\n
@@ -231,8 +192,8 @@ BEGIN:VEVENT
 SUMMARY:W - Techniki i systemy pomiarowe [wykład]
 DTSTART;VALUE=DATE-TIME:20261210T113000
 DTEND;VALUE=DATE-TIME:20261210T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159085@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244800@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51035\n
@@ -244,8 +205,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261210T150000
 DTEND;VALUE=DATE-TIME:20261210T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159297@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245012@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -257,8 +218,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261210T164500
 DTEND;VALUE=DATE-TIME:20261210T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158686@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244401@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -270,8 +231,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20261211T094500
 DTEND;VALUE=DATE-TIME:20261211T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158531@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244246@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -283,8 +244,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261211T113000
 DTEND;VALUE=DATE-TIME:20261211T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159137@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244852@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -296,8 +257,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20261215T094500
 DTEND;VALUE=DATE-TIME:20261215T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158837@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244552@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -309,8 +270,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261215T113000
 DTEND;VALUE=DATE-TIME:20261215T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158213@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243928@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -322,8 +283,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261215T131500
 DTEND;VALUE=DATE-TIME:20261215T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158549@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244264@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -335,8 +296,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261216T094500
 DTEND;VALUE=DATE-TIME:20261216T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158414@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244129@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -348,8 +309,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261216T113000
 DTEND;VALUE=DATE-TIME:20261216T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158945@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244660@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -361,8 +322,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20261217T080000
 DTEND;VALUE=DATE-TIME:20261217T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158262@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243977@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -374,8 +335,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261217T150000
 DTEND;VALUE=DATE-TIME:20261217T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159298@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245013@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -387,8 +348,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261217T164500
 DTEND;VALUE=DATE-TIME:20261217T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158687@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244402@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -400,8 +361,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20261218T094500
 DTEND;VALUE=DATE-TIME:20261218T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158532@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244247@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -413,8 +374,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261218T113000
 DTEND;VALUE=DATE-TIME:20261218T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159138@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244853@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -426,8 +387,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20261222T094500
 DTEND;VALUE=DATE-TIME:20261222T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158838@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244553@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -439,8 +400,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261222T113000
 DTEND;VALUE=DATE-TIME:20261222T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158214@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243929@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -452,8 +413,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261222T131500
 DTEND;VALUE=DATE-TIME:20261222T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158550@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244265@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -465,8 +426,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20261223T094500
 DTEND;VALUE=DATE-TIME:20261223T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158415@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244130@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -478,8 +439,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20261223T113000
 DTEND;VALUE=DATE-TIME:20261223T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158946@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244661@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -491,8 +452,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270107T080000
 DTEND;VALUE=DATE-TIME:20270107T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158263@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243978@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -504,8 +465,8 @@ BEGIN:VEVENT
 SUMMARY:C - Techniki i systemy pomiarowe [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270107T094500
 DTEND;VALUE=DATE-TIME:20270107T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158850@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244565@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B17\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51037\n
@@ -517,8 +478,8 @@ BEGIN:VEVENT
 SUMMARY:W - Techniki i systemy pomiarowe [wykład]
 DTSTART;VALUE=DATE-TIME:20270107T113000
 DTEND;VALUE=DATE-TIME:20270107T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159091@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244806@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51035\n
@@ -530,8 +491,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270107T150000
 DTEND;VALUE=DATE-TIME:20270107T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159299@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245014@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -543,8 +504,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270107T164500
 DTEND;VALUE=DATE-TIME:20270107T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158688@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244403@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -556,8 +517,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270108T094500
 DTEND;VALUE=DATE-TIME:20270108T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158533@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244248@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -569,8 +530,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270108T113000
 DTEND;VALUE=DATE-TIME:20270108T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159139@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244854@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -582,8 +543,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20270112T094500
 DTEND;VALUE=DATE-TIME:20270112T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158839@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244554@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -595,8 +556,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270112T113000
 DTEND;VALUE=DATE-TIME:20270112T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158215@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243930@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -608,8 +569,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270112T131500
 DTEND;VALUE=DATE-TIME:20270112T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158551@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244266@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -621,8 +582,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270113T094500
 DTEND;VALUE=DATE-TIME:20270113T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158416@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244131@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -634,8 +595,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270113T113000
 DTEND;VALUE=DATE-TIME:20270113T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158947@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244662@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -647,8 +608,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270114T080000
 DTEND;VALUE=DATE-TIME:20270114T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158264@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243979@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -660,8 +621,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270114T150000
 DTEND;VALUE=DATE-TIME:20270114T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159300@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245015@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -673,8 +634,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270114T164500
 DTEND;VALUE=DATE-TIME:20270114T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158689@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244404@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -686,8 +647,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270115T094500
 DTEND;VALUE=DATE-TIME:20270115T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158534@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244249@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -699,8 +660,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270115T113000
 DTEND;VALUE=DATE-TIME:20270115T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159140@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244855@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -712,8 +673,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20270119T094500
 DTEND;VALUE=DATE-TIME:20270119T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158840@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244555@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -725,8 +686,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270119T113000
 DTEND;VALUE=DATE-TIME:20270119T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158216@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243931@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -738,8 +699,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270119T131500
 DTEND;VALUE=DATE-TIME:20270119T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158552@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244267@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -751,8 +712,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270120T094500
 DTEND;VALUE=DATE-TIME:20270120T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158417@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244132@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -764,8 +725,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270120T113000
 DTEND;VALUE=DATE-TIME:20270120T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158948@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244663@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -777,8 +738,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270121T080000
 DTEND;VALUE=DATE-TIME:20270121T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158265@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243980@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -790,8 +751,8 @@ BEGIN:VEVENT
 SUMMARY:C - Techniki i systemy pomiarowe [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270121T094500
 DTEND;VALUE=DATE-TIME:20270121T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158848@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244563@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B17\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51037\n
@@ -803,8 +764,8 @@ BEGIN:VEVENT
 SUMMARY:W - Techniki i systemy pomiarowe [wykład]
 DTSTART;VALUE=DATE-TIME:20270121T113000
 DTEND;VALUE=DATE-TIME:20270121T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159089@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244804@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51035\n
@@ -816,8 +777,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270121T150000
 DTEND;VALUE=DATE-TIME:20270121T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159301@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245016@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -829,8 +790,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270121T164500
 DTEND;VALUE=DATE-TIME:20270121T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158690@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244405@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -842,8 +803,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270122T094500
 DTEND;VALUE=DATE-TIME:20270122T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158535@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244250@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -855,8 +816,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270122T113000
 DTEND;VALUE=DATE-TIME:20270122T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159141@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244856@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -868,8 +829,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20270126T094500
 DTEND;VALUE=DATE-TIME:20270126T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158841@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244556@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -881,8 +842,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270126T113000
 DTEND;VALUE=DATE-TIME:20270126T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158217@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243932@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -894,8 +855,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270126T131500
 DTEND;VALUE=DATE-TIME:20270126T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158553@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244268@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -907,8 +868,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270127T094500
 DTEND;VALUE=DATE-TIME:20270127T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158418@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244133@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -920,8 +881,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270127T113000
 DTEND;VALUE=DATE-TIME:20270127T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158949@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244664@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -933,8 +894,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270128T080000
 DTEND;VALUE=DATE-TIME:20270128T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158266@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243981@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -946,8 +907,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270128T150000
 DTEND;VALUE=DATE-TIME:20270128T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159302@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245017@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -959,8 +920,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270128T164500
 DTEND;VALUE=DATE-TIME:20270128T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158691@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244406@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -972,8 +933,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270129T094500
 DTEND;VALUE=DATE-TIME:20270129T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158536@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244251@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -985,8 +946,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270129T113000
 DTEND;VALUE=DATE-TIME:20270129T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159142@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244857@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -998,8 +959,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20270202T094500
 DTEND;VALUE=DATE-TIME:20270202T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158842@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244557@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -1011,8 +972,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270202T113000
 DTEND;VALUE=DATE-TIME:20270202T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158218@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243933@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -1024,8 +985,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270202T131500
 DTEND;VALUE=DATE-TIME:20270202T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158554@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244269@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -1037,8 +998,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270203T094500
 DTEND;VALUE=DATE-TIME:20270203T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158419@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244134@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -1050,8 +1011,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270203T113000
 DTEND;VALUE=DATE-TIME:20270203T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158950@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244665@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -1063,8 +1024,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270204T080000
 DTEND;VALUE=DATE-TIME:20270204T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158267@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243982@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -1076,8 +1037,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270204T150000
 DTEND;VALUE=DATE-TIME:20270204T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159303@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245018@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -1089,8 +1050,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270204T164500
 DTEND;VALUE=DATE-TIME:20270204T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158692@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244407@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -1102,8 +1063,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270205T094500
 DTEND;VALUE=DATE-TIME:20270205T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158537@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244252@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -1115,8 +1076,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270205T113000
 DTEND;VALUE=DATE-TIME:20270205T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159143@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244858@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
@@ -1128,8 +1089,8 @@ BEGIN:VEVENT
 SUMMARY:W - Wytrzymałość materiałów [wykład]
 DTSTART;VALUE=DATE-TIME:20270209T094500
 DTEND;VALUE=DATE-TIME:20270209T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158843@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244558@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C113\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51034\n
@@ -1141,8 +1102,8 @@ BEGIN:VEVENT
 SUMMARY:C - Matematyka III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270209T113000
 DTEND;VALUE=DATE-TIME:20270209T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158219@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243934@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B19\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51024\n
@@ -1154,8 +1115,8 @@ BEGIN:VEVENT
 SUMMARY:C - Wytrzymałość materiałów [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270209T131500
 DTEND;VALUE=DATE-TIME:20270209T144500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158555@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244270@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51032\n
@@ -1167,8 +1128,8 @@ BEGIN:VEVENT
 SUMMARY:C - Mechanika ogólna II [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270210T094500
 DTEND;VALUE=DATE-TIME:20270210T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158420@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244135@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B16\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51030\n
@@ -1180,8 +1141,8 @@ BEGIN:VEVENT
 SUMMARY:L - Techniki i systemy pomiarowe [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270210T113000
 DTEND;VALUE=DATE-TIME:20270210T130000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158951@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244666@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M17\nCSI Budynek G - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51036\n
@@ -1193,8 +1154,8 @@ BEGIN:VEVENT
 SUMMARY:W - Matematyka III [wykład]
 DTSTART;VALUE=DATE-TIME:20270211T080000
 DTEND;VALUE=DATE-TIME:20270211T093000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158268@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7243983@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: C302\nPocztowa - Instytut Matematyki i Informatyki\n\nht
  tps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/p
  okazZajecia&gr_nr=1&zaj_cyk_id=51025\n
@@ -1206,8 +1167,8 @@ BEGIN:VEVENT
 SUMMARY:C - Lektorat języka angielskiego III [ćwiczenia]
 DTSTART;VALUE=DATE-TIME:20270211T150000
 DTEND;VALUE=DATE-TIME:20270211T163000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159304@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7245019@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B9\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://u
  sosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZaj
  ecia&gr_nr=1&zaj_cyk_id=51039\n
@@ -1219,8 +1180,8 @@ BEGIN:VEVENT
 SUMMARY:L - Wytrzymałość materiałów [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270211T164500
 DTEND;VALUE=DATE-TIME:20270211T181500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158693@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244408@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: M12\nCSI Budynek H - Laboratoria Mechaniki i Budowy Masz
  yn\n\nhttps://usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/prze
  dmioty/pokazZajecia&gr_nr=1&zaj_cyk_id=51033\n
@@ -1232,8 +1193,8 @@ BEGIN:VEVENT
 SUMMARY:W - Mechanika ogólna II [wykład]
 DTSTART;VALUE=DATE-TIME:20270212T094500
 DTEND;VALUE=DATE-TIME:20270212T111500
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7158538@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244253@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: A207\nBudynek Główny - Rektorat\n\nhttps://usosweb.pan
  schelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZajecia&gr_nr
  =1&zaj_cyk_id=51031\n
@@ -1245,8 +1206,8 @@ BEGIN:VEVENT
 SUMMARY:L - CAD [laboratorium]
 DTSTART;VALUE=DATE-TIME:20270212T113000
 DTEND;VALUE=DATE-TIME:20270212T140000
-DTSTAMP;VALUE=DATE-TIME:20261201T023543Z
-UID:sm-7159144@usosapi.panschelm.edu.pl
+DTSTAMP;VALUE=DATE-TIME:20261202T025014Z
+UID:sm-7244859@usosapi.panschelm.edu.pl
 DESCRIPTION:Sala: B10\nCSI Budynek J - Laboratoria Budownictwa\n\nhttps://
  usosweb.panschelm.edu.pl/kontroler.php?_action=katalog2/przedmioty/pokazZa
  jecia&gr_nr=1&zaj_cyk_id=51038\n
